@@ -12,3 +12,11 @@ local.properties
 .DS_Store
 
 /dist/
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+credentials.json
+secrets.json
+*.key
