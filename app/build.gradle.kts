@@ -10,7 +10,7 @@ android {
     defaultConfig {
         applicationId = "inc.fun.joyride"
         minSdk = 33
-        targetSdk = 37
+        targetSdk = 35
         versionCode = 28
         versionName = "0.1.27"
         ndk { abiFilters += listOf("arm64-v8a", "armeabi-v7a") }
